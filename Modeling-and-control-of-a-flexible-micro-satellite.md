@@ -2,7 +2,7 @@ DEMETER (Detection of Electro-Magnetic Emissions Transmitted from Earthquake Reg
 
 In addition to the central body and the solar panels, DEMETER is composed of 4 long flexible appendices oriented in di↵erent directions and fixed at different positions distinct from the center of gravity.
 
-![Figure 1: DEMETRE micro-satellite](         Modeling-and-Control-of-a-Flexible-Micro-Satellite/images/f1_DEMETER_Micro_Satellite.PNG       )
+![Figure 1: DEMETRE micro-satellite](https://github.com/omerenk/Modeling-and-Control-of-a-Flexible-Micro-Satellite/blob/master/images/f1_DEMETER_Micro_Satellite.PNG)
 
 During the mission, four di↵erent modes with specific requirements can be operated: acquisition and safehold mode, coarse transition mode, normal mode and orbit control mode. The scientific mission is performed during the normal mode. It requires accurate pointing and therefore a particularly high level of performance and robustness of the AOCS (Attitude and Orbit Control System).
 

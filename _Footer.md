@@ -1,0 +1,1 @@
+Powered by Ömer Eren Can KOÇULU and Şükrü Can ÖZER 

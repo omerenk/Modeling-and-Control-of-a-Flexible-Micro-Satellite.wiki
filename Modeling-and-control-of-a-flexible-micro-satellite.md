@@ -7,6 +7,6 @@ In addition to the central body and the solar panels, DEMETER is composed of 4 l
 During the mission, four di↵erent modes with specific requirements can be operated: acquisition and safehold mode, coarse transition mode, normal mode and orbit control mode. The scientific mission is performed during the normal mode. It requires accurate pointing and therefore a particularly high level of performance and robustness of the AOCS (Attitude and Orbit Control System).
 
 The objectives of the workshop are threefold:
-*implement a realistic model of the satellite including actuator, sensor and estimator,
-*design control laws to ensure a fine pointing during normal operation,
-*validate the stability and the performance properties of the controlled system.
+* implement a realistic model of the satellite including actuator, sensor and estimator,
+* design control laws to ensure a fine pointing during normal operation,
+* validate the stability and the performance properties of the controlled system.
